@@ -1,1 +1,0 @@
-©  2022 Gamelab - Tous droits réservé.
