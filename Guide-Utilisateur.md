@@ -2,9 +2,11 @@
 
 # Sommaire
 1. [Installation](#Installation)
-2. [Item-1](#Item-1)
-3. [Item-2](#Item-2)
-4. [Item-3](#Item-3)
+2. [Générale](#Générale)
+3. [Posts](#Posts)
+4. [Trending](#Trending)
+5. [Games](#Games)
+6. [Profil](#Profil)
 
 # Installation
 
@@ -20,8 +22,57 @@
   * npm start
 * Aller sur http://localhost:3000
 
-# Item-1
+# Générale
 
-# Item-2
+## Creer son compte
 
-# Item-3
+## Se connecter
+
+## Naviguer sur le site
+
+# Posts
+
+## Ajouter un post
+
+## Editer, Supprimer un post
+
+## Ajouter un commentaire
+
+## Editer, supprimer un commentaire
+
+## Aimer, Partager un post
+
+## Aimer, Partager un commentaire
+
+## Suivre, Ne plus suivre un utilisateur
+
+# Trending
+
+Fonctionnalités en cours de dev.
+Ca arrive bientôt!
+
+# Games
+
+## Ajouter un jeu
+
+## Modifier, Supprimer un jeu
+
+## Acheter un jeu
+
+## Jouer à un jeu
+
+## Ajouter un avis
+
+## Modifier, Supprimer un avis
+
+# Profil
+
+## Modifier sa photo de profil
+
+## Modifier sa bio
+
+## Voir ses abonnements et abonnés
+
+## Changer de thème
+
+## Gérer la sécurité de son compte
