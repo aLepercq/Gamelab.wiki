@@ -67,12 +67,28 @@ Ca arrive bientôt!
 
 # Profil
 
+Se rendre sur la page "Profil" du site, accessible via ces deux icones, depuis n'importe où sur le site: . 
+Se connecter.
+
+
 ## Modifier sa photo de profil
+Cliquer sur le bouton "choisir une photo", sélectionner la photo de votre choix sur votre PC. 
+Cliquer ensuite sur "valider".
+
+Attention l'upload d'image ne fonctionne pas encore en v2022.03.24
 
 ## Modifier sa bio
+Cliquer sur le champ de texte ou le bouton "modifier" puis modifier la bio.
+Cliquer ensuite sur "valider".
 
 ## Voir ses abonnements et abonnés
+Il suffit cliquer sur les boutons correspondants pour voir apparaitre la liste de vos abonements ou abonnés.
 
 ## Changer de thème
+Vous avez accès à un choix limité de thèmes.
+Il suffit de cliquer sur le nom du thème pour l'activer instantanément.
+Attention: Il est nécessaire d'actualiser le site pour changer de thème après avoir navigué sur les autres pages.
 
 ## Gérer la sécurité de son compte
+
+Fonctionnalités absente en v2022.03.24
