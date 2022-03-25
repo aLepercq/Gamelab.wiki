@@ -60,10 +60,20 @@ Cliquer sur l'icone fusée vous amène sur la page Trending.
 Cliquer sur l'icone manette vous amène sur la page Games.
 Cliquer sur l'icone personnage ou votre pseudo ou votre photo de profil vous amène sur la page Profil.
 
-
 # Posts
 
 ## 3.1 Ajouter un post
+En haut de la page Home vous pouvez créer un nouveau post, la prévisualisation est instantanée.
+Un post peut contenir:
+* du texte avec ne limite de 1 000 caractère (C'est pas twitter ici).
+* une image (l'upload ne fonctionne pas encore, oui ça twitter le fait): lien web
+* une vidéo:
+   * YouTube : lien youtube de type <embed>, exemple: https://www.youtube.com/embed/gypaGzIEiTE?list=RDgypaGzIEiTE
+   * Dailymotion, Vimeo : pas supporté en v2022.03.24
+* un gif: au format .gif, lien web uniquement
+
+![image](https://user-images.githubusercontent.com/55810459/160031732-df43fa71-ca5f-40ed-9e36-9cd25cd27d28.png)
+
 
 ## 3.2 Editer, Supprimer un post
 
