@@ -95,10 +95,23 @@ Editer le commentaire ou le supprimer en cliquant sur :
 
 
 ## 3.5 Aimer, Partager un post
+Pour aimer un post, cliquer sur 
+![image](https://user-images.githubusercontent.com/55810459/160033015-c49c06a3-a457-48e0-bdd4-2b83677bc055.png)
+Il est actuellement nécessaire d'actualiser la page pour que le like soit pris en compte.
+Le partage n'est pas encore possible
 
 ## 3.6 Aimer, Partager un commentaire
+Fonctionnalités absente en v2022.03.24
 
 ## 3.7 Suivre, Ne plus suivre un utilisateur
+Cliquer sur 
+![image](https://user-images.githubusercontent.com/55810459/160033139-b7c2aadd-309b-40a8-9ee1-d98ade6dfa65.png)
+pour suivre l'utilisateur.
+
+Si l'utilisateur est déjà suivi, l'icone apparait comme ça
+![image](https://user-images.githubusercontent.com/55810459/160033223-99152ea0-fa88-4a81-9589-11cd6c3701d0.png)
+
+Pour l'heure suivre un utilisateur ne fonctionne pas.
 
 # Trending
 
