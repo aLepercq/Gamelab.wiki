@@ -24,27 +24,58 @@
 
 # Générale
 
-## Creer son compte
+## 2.1 Créer son compte
+Remplir le formulaire d'inscription en respectant les spécifications: 
+* pseudo et adresse mail unique
+* adresse mail valide
+* mot de passe de 6 caractère minimum et identiques
+* accepter les CGU (accessible en cliquant dessus)
 
-## Se connecter
+![image](https://user-images.githubusercontent.com/55810459/160026632-641f32ca-2958-4b6d-88b8-af896fa2bc45.png)
 
-## Naviguer sur le site
+En cas d'erreur un message vous l'indique.
+Ensuite vous devez vous connecter
+
+## 2.2 Se connecter
+Remplir le formulaire avec vos identifiants de connexion.
+
+![image](https://user-images.githubusercontent.com/55810459/160027769-3d65448a-afc1-48eb-b375-978411845558.png)
+
+Pour l'heure il n'y a pas de message d'erreur renvoyé en cas de mauvaise saisi.
+Une fois connecté, vous n'aurez plus besoin de vous reconnecter lors de visites ultérieures pendant 21 jours.
+Vous pouvez vous déconnecter à tout moment.
+
+## 2.3 Se déconnecter
+Il suffit de cliquer sur l'icone suivant, accessible depuis n'importe où sur le site: 
+![image](https://user-images.githubusercontent.com/55810459/160027963-51669d57-8023-47b7-8ac1-f0b4fa8a594c.png)
+
+
+## 2.4 Naviguer sur le site
+La barre de navigation est accessible depuis toutes les pages du sites.
+
+![image](https://user-images.githubusercontent.com/55810459/160028206-fc0cbc59-627b-4242-86ae-c500b4adedb8.png)
+
+Cliquer sur le logo Gamelab, le titre ou l'icone Home vous amène sur la page Home du site.
+Cliquer sur l'icone fusée vous amène sur la page Trending.
+Cliquer sur l'icone manette vous amène sur la page Games.
+Cliquer sur l'icone personnage ou votre pseudo ou votre photo de profil vous amène sur la page Profil.
+
 
 # Posts
 
-## Ajouter un post
+## 3.1 Ajouter un post
 
-## Editer, Supprimer un post
+## 3.2 Editer, Supprimer un post
 
-## Ajouter un commentaire
+## 3.3 Ajouter un commentaire
 
-## Editer, supprimer un commentaire
+## 3.4 Editer, supprimer un commentaire
 
-## Aimer, Partager un post
+## 3.5 Aimer, Partager un post
 
-## Aimer, Partager un commentaire
+## 3.6 Aimer, Partager un commentaire
 
-## Suivre, Ne plus suivre un utilisateur
+## 3.7 Suivre, Ne plus suivre un utilisateur
 
 # Trending
 
@@ -53,42 +84,53 @@ Ca arrive bientôt!
 
 # Games
 
-## Ajouter un jeu
+## 5.1 Ajouter un jeu
 
-## Modifier, Supprimer un jeu
+## 5.2 Modifier, Supprimer un jeu
 
-## Acheter un jeu
+## 5.3 Acheter un jeu
 
-## Jouer à un jeu
+## 5.4 Jouer à un jeu
 
-## Ajouter un avis
+## 5.5 Ajouter un avis
 
-## Modifier, Supprimer un avis
+## 5.6 Modifier, Supprimer un avis
 
 # Profil
 
-Se rendre sur la page "Profil" du site, accessible via ces deux icones, depuis n'importe où sur le site: . 
+Se rendre sur la page "Profil" du site, accessible via ces deux icones, depuis n'importe où sur le site: 
+![image](https://user-images.githubusercontent.com/55810459/160030171-f4fb3b5c-6a89-4049-9195-ddbb54385a1a.png) 
+![image](https://user-images.githubusercontent.com/55810459/160030189-a4b7975a-2060-4273-a95c-665659b20118.png)
+
 Se connecter.
 
 
-## Modifier sa photo de profil
-Cliquer sur le bouton "choisir une photo", sélectionner la photo de votre choix sur votre PC. 
-Cliquer ensuite sur "valider".
+## 6.1 Modifier sa photo de profil
+Cliquer sur le bouton "Changer d'image", sélectionner la photo de votre choix sur votre PC. 
+La prévisualisation est instantanée. Cliquer ensuite sur "Envoyer".
 
 Attention l'upload d'image ne fonctionne pas encore en v2022.03.24
 
-## Modifier sa bio
-Cliquer sur le champ de texte ou le bouton "modifier" puis modifier la bio.
-Cliquer ensuite sur "valider".
+## 6.2 Modifier sa bio
+Cliquer sur le champ de texte ou le bouton "Modifier bio" puis modifier la bio.
+Cliquer ensuite sur "Valider modifications".
 
-## Voir ses abonnements et abonnés
-Il suffit cliquer sur les boutons correspondants pour voir apparaitre la liste de vos abonements ou abonnés.
+## 6.3 Voir ses abonnements et abonnés
+Il suffit cliquer sur les boutons correspondants pour voir apparaitre la liste de vos abonnements ou abonnés.
+Vous pouvez gérer vos abonnements depuis les pop-up.
 
-## Changer de thème
+Attention la gestion des abonnements ne fonctionne pas encore en v2022.03.24
+
+## 6.4 Changer de thème
 Vous avez accès à un choix limité de thèmes.
 Il suffit de cliquer sur le nom du thème pour l'activer instantanément.
-Attention: Il est nécessaire d'actualiser le site pour changer de thème après avoir navigué sur les autres pages.
 
-## Gérer la sécurité de son compte
+Passer la souris sur les couleurs vous indique leur utilisation.
+
+![image](https://user-images.githubusercontent.com/55810459/160029048-e24651b2-60ef-45e8-b0cd-ae3aaa2d1b6d.png)
+
+Attention: Il est nécessaire d'actualiser le site pour changer de nouveau de thème après avoir navigué sur les autres pages.
+
+## 6.5 Gérer la sécurité de son compte
 
 Fonctionnalités absente en v2022.03.24
