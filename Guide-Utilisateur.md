@@ -74,12 +74,25 @@ Un post peut contenir:
 
 ![image](https://user-images.githubusercontent.com/55810459/160031732-df43fa71-ca5f-40ed-9e36-9cd25cd27d28.png)
 
+Cliquer sur "Annuler" pour annuler le post ou sur "Envoyer" pour l'envoyer.
 
 ## 3.2 Editer, Supprimer un post
+Deux icones apparaissant sous vos post pour éditer ou supprimer.
+![image](https://user-images.githubusercontent.com/55810459/160032173-8978a732-95fc-447e-9549-698603e708ae.png)
+
+Il n'est pas encore possible d'éditer un lien vers une vidéo, une image ou un gif.
 
 ## 3.3 Ajouter un commentaire
+Cliquer sur cet icone: 
+![image](https://user-images.githubusercontent.com/55810459/160032426-042cd559-90f4-4463-b650-012fa9dad0ab.png)
+
+Le chiffre à coter indique le nombre de commentaire que le post a reçu.
 
 ## 3.4 Editer, supprimer un commentaire
+Cliquer sur cet icone ![image](https://user-images.githubusercontent.com/55810459/160032763-dc3216c8-4626-40e0-9f81-43bdcaa5435f.png)
+Editer le commentaire ou le supprimer en cliquant sur : 
+![image](https://user-images.githubusercontent.com/55810459/160032846-b887e01f-10d1-4596-8380-b7f96726ace8.png)
+
 
 ## 3.5 Aimer, Partager un post
 
