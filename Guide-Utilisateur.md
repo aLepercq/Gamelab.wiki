@@ -79,22 +79,41 @@ Cliquer sur l'icone personnage ou votre pseudo ou votre photo de profil vous am�
 
 # Trending
 
-Fonctionnalités en cours de dev.
-Ca arrive bientôt!
+Fonctionnalités en cours de dev, ça arrive bientôt!
 
 # Games
 
 ## 5.1 Ajouter un jeu
+Remplir le formulaire et cliquer sur "Envoyer".
+
+![image](https://user-images.githubusercontent.com/55810459/160030684-095401bf-c54f-435b-a8f6-16d6c270fb01.png)
+
+Un message d'erreur vous indique si un champ est mal rempli.
+
+Attention ne fonctionne pas en v2022.03.24
 
 ## 5.2 Modifier, Supprimer un jeu
+Cliquer sur les icones suivant: 
+![image](https://user-images.githubusercontent.com/55810459/160030615-ad6b0d0a-f154-473e-98df-9aac1ea3db89.png)
+
+Attention seul la description peut être modifié en v2022.03.24
 
 ## 5.3 Acheter un jeu
+Attention: ne fonctionne pas encore en v2022.03.24
 
 ## 5.4 Jouer à un jeu
+Il suffit de cliquer sur l'illustration du jeu
+
+![image](https://user-images.githubusercontent.com/55810459/160030938-ed3921cc-c43a-476d-a062-f8b598df455f.png)
 
 ## 5.5 Ajouter un avis
+Attention: ne fonctionne pas encore en v2022.03.24
 
 ## 5.6 Modifier, Supprimer un avis
+Attention: ne fonctionne pas encore en v2022.03.24
+
+## 5.7 Partager sur les réseaux sociaux
+Attention: ne fonctionne pas encore en v2022.03.24
 
 # Profil
 
