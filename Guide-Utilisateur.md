@@ -96,7 +96,7 @@ Attention ne fonctionne pas en v2022.03.24
 Cliquer sur les icones suivant: 
 ![image](https://user-images.githubusercontent.com/55810459/160030615-ad6b0d0a-f154-473e-98df-9aac1ea3db89.png)
 
-Attention seul la description peut être modifié en v2022.03.24
+Attention seule la description peut être modifié en v2022.03.24
 
 ## 5.3 Acheter un jeu
 Attention: ne fonctionne pas encore en v2022.03.24
