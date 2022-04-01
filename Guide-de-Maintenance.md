@@ -48,7 +48,7 @@ Ces controllers peuvent nécessiter l'utilisation d'autres modules:
 
 ## Schema relationnel du front-end
 
-![image](https://user-images.githubusercontent.com/55810459/161344863-510e1335-8951-47e8-99b9-0182e3eb20ff.png)
+![image](https://user-images.githubusercontent.com/55810459/161345080-a1f53c2a-192b-4a48-ad04-9e21dc6630a5.png)
 
 
 ## Reducers
