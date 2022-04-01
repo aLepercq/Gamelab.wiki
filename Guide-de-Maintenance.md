@@ -48,6 +48,9 @@ Ces controllers peuvent nécessiter l'utilisation d'autres modules:
 
 ## Schema relationnel du front-end
 
+![image](https://user-images.githubusercontent.com/55810459/161344863-510e1335-8951-47e8-99b9-0182e3eb20ff.png)
+
+
 ## Reducers
 
 Ce sont des bases de données stockées en local qui permettent une navigation plus fluide une fois la page chargée.
